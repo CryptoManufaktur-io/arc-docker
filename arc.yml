@@ -147,8 +147,6 @@ services:
       - --follow.endpoint=${CL_UPSTREAM_ENDPOINT_1}
       - --follow.endpoint=${CL_UPSTREAM_ENDPOINT_2}
       - --follow.endpoint=${CL_UPSTREAM_ENDPOINT_3}
-      - --execution-persistence-backpressure
-      - --execution-persistence-backpressure-threshold=${CL_BACKPRESSURE_THRESHOLD:-16}
       - --metrics=0.0.0.0:${CL_METRICS_PORT:-29000}
     depends_on:
       arc-execution:
